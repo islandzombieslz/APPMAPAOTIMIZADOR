@@ -76,3 +76,5 @@ V22.3: endereço comercial 400 da Colares Moreira com complemento de salão ou b
 V22.4: importação de planilha contendo exclusivamente paradas +01, +02 etc. adiciona à rota existente sem substituí-la; marcadores extras roxos, links Maps privados preservados no navegador e na exportação. Endereços sem coordenadas ficam na lista para edição.
 
 V22.5: paradas extras (+NN) com coordenadas válidas não são limitadas pelo polígono operacional. Limites visuais do mapa e tiles removidos; entregas normais continuam filtradas. Edição e otimização preservam pontos extras válidos.
+
+V22.6: recupera coordenadas de links completos das extras pendentes; referência pública do DOM Concept Holandeses via link Apple Maps do diretório https://jornalmaranhaoagora.com.br/lugar/dom-concept-holandeses-salao-de-beleza-sao-luis. Permite marcar extras pendentes diretamente no mapa, e reimportar coordenadas ausentes sem duplicar registros existentes.
