@@ -72,3 +72,5 @@ Referências adicionais: Fecomércio (https://fecomercio-ma.com.br/onde-estamos/
 V22.2: Rua dos Jambos (Jardim Renascença) corrigida com referência aproximada de https://guiamapa.com/ma/sao-luis/jardim-renascenca/rua-dos-jambos; coordenadas antigas conhecidas são migradas automaticamente, preservando correções manuais. Cada pacote no cartão da parada tem botão × para remoção individual com confirmação, persistida no navegador.
 
 V22.3: endereço comercial 400 da Colares Moreira com complemento de salão ou bloco 1 loja 2 reconhece Tropical Shopping (centro do prédio, não loja individual). Alvos de toque ampliados e seleção pelo marcador próximo, rótulos de vias MapLibre visíveis mais cedo quando os dados do mapa permitem. Atalho Android para SPX Motorista Parceiro (pacote oficial com fallback Google Play). Nenhum dado pessoal incluído.
+
+V22.4: importação de planilha contendo exclusivamente paradas +01, +02 etc. adiciona à rota existente sem substituí-la; marcadores extras roxos, links Maps privados preservados no navegador e na exportação. Endereços sem coordenadas ficam na lista para edição.
