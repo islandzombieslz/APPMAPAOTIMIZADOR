@@ -66,3 +66,5 @@ V21: 258 registros, 189 coordenadas totais / 173 dentro da área; 10 locais ante
 ## V22 — Rotação 2D e importação
 
 MapLibre em celulares com rotação por dois dedos e inclinação desativada; Leaflet sem rotação é contingência. XLSX ignora dimensões inválidas. Coordenadas repetidas em três ou mais logradouros são invalidadas. Referências de rua/CEP são aproximadas (fonte: https://www.ruacep.com.br/ma/sao-luis/renascenca/). Busca local por destinatário, código ou CEP. Nenhum dado de entrega incluído no repositório.
+
+Referências adicionais: Fecomércio (https://fecomercio-ma.com.br/onde-estamos/ e https://www.openstreetmap.org/way/1228108183), Rua Vinte e Oito (https://www.ruacep.com.br/ma/sao-luis/ponta-dareia/65077347-rua-vinte-e-oito/); Ronald Carvalho e Marcelino Champagnat usam pontos de referência de edifícios na mesma rua, não a portaria do destino.
